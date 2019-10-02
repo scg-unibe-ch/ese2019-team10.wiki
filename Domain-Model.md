@@ -1,0 +1,1 @@
+General description of the project: problem or need to solve, entities, relationships, roles, etc.
