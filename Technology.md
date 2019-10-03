@@ -1,4 +1,3 @@
 ## Platforms
-***
 * Ionic
 * Express.js
