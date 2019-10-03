@@ -1,1 +1,1 @@
-Class, Stories
+Class, Relationships
