@@ -1,5 +1,5 @@
 ## Roles:
-* Product Owner
-* Project Manager
-* Backend Developer
-* Frontend Developer
+* Product Owner: Benjamin Bläsi
+* Project Manager: Jairo Erazo
+* Backend Developer: Benjamin Bläsi, Jairo Erazo
+* Frontend Developer: Benjamin Hodel, David Herrmann
