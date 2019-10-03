@@ -1,5 +1,4 @@
 ## Welcome to the ese2019-team10 wiki!
-***
 ### Content
 * [Team](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Team)
 * [Domain Model](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Domain-Model)
