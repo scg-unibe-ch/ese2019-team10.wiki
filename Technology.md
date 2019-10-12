@@ -23,4 +23,4 @@ CONTAINER ID        IMAGE                   COMMAND                  CREATED    
 ad902537af60        mariadb:10.4.3          "docker-entrypoint.s…"   16 seconds ago      Up 15 seconds       3306/tcp                   database-dev
 ```
 
-On MacOS, 'sudo' can be omitted. The first time you run this will take some time because all the required data must be downloaded first. Afterwards, the build process will take about 10 seconds. 
+On MacOS, 'sudo' can be omitted. The first time you run this will take some time because all the required data must be downloaded first. Afterwards, the build process will take about 10-20 seconds. Note that the database will not be reachable from localhost. It is launched inside a docker-network called 'dev-net' and listens on 'database-dev:3306'.
