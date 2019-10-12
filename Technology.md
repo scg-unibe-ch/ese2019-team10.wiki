@@ -7,7 +7,7 @@
 ### Short introduction to Docker
 With Docker its possible to run applications in customized containers. We, for example, run three Linux containers to develop our back-end infrastructure: one container for the express.js application, one for the MariaDB database and one for phpmyadmin. Thanks to docker, we can easily specify what versions we want to use and can run this environment on Linux as well as on MacOS and on Windows.
 
-The easiest way to build the back-end and set up the infrastructure on Linux/MacOS is to run the shell script in the back-end folder ('build_and_run.sh'). It must be executed from inside the back-end folder and the first (and only) argument must be the path to a directory that will contain the volume for the database container (this is required to make changes on the database persistent). 
+The easiest way to build the back-end and set up the infrastructure on Linux/MacOS is to run the shell script in the back-end folder ('build_and_run.sh'). It must be executed from inside the back-end folder and the first (and only) argument must be the path to a directory that will contain the volume for the database container (this is required to make changes on the database persistent).
 
 ```
 $ cd /PATH/TO/GIT/DIR/backend
