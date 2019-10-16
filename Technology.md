@@ -4,10 +4,21 @@
 * Database: MariaDB v 10.4.3
 * Docker v x.x
 
-### Short introduction to Docker
-With Docker it is possible to run applications in customized containers. We, for example, run three Linux containers to develop our back-end infrastructure: one container for the express.js application, one for the MariaDB database and one for phpmyadmin. Thanks to Docker, we can easily specify what software versions we want to use and we can run this environment on Linux as well as on MacOS and on Windows.
+## Short introduction to Docker
+With Docker it is possible to run applications in customized containers. We, for example, run three Linux containers to develop our back-end infrastructure: one container for the express.js application, one for the MariaDB database and one for phpmyadmin. Thanks to Docker, we can easily specify what software versions we want to use and we can run this environment on Linux as well as on MacOS and on Windows (our current setup is not quite compatible with Windows).
 
-The easiest way to build the back-end and set up the infrastructure on Linux/MacOS is to run the shell script in the back-end folder ('build_and_run.sh'). It must be executed from inside the back-end folder and the first (and only) argument must be the path to a directory that will contain the volume for the database container (this is required to make changes on the database persistent).
+### Setup using docker-compose
+`docker-compose` helps to 'compose' more complex Docker setups. Docker for Windows and MacOS ships with `docker-compose`, on Linux it must be installed manually (for the most distributions it can be installed from the repository).
+
+To fire up the the containers, do the following:
+```cd GIT_REPO && docker-compose up -d```
+This reads the `docker-compose.yml` file and sets up the containers accordingly. I will not dive into the specifics of our setup. The important thing to know is that `docker-compose` builds a mariadb and a phpmyadmin container from [dockerhub](https://hub.docker.com/) images and a node.js-webserver from the `backend/Dockerfile`. The database folder for mariadb (the database is stored under `/var/lib/mysql`) is stored at `GIT_REPO/../ese-db-volume`. If we would not store the database outside the container, it would be lost after an update to the database container which might become annoying later on in the development process (furthermore it can easily be moved and saved this way). **Three very important remarks for the use of `docker-compose`:**
+* If the design of the Database changes in a way that a table cannot just be expanded, it may be necessary to remove the folder `GIT_REPO/../ese-db-volume` (i didn't test that, however, it assume it could be problematic).
+* After changing something in the back-end, `docker-compose` must be called with the `--build`-flag. Otherwise Docker will use cached files instead of recompiling the TypeScript code.
+* I forgot the third and will add it as soon as I remember.
+
+### Setup using the bash-script (deprecated)
+Another way to build the back-end and set up the infrastructure on Linux/MacOS is to run the shell script in the back-end folder ('build_and_run.sh'). It must be executed from inside the back-end folder and the first (and only) argument must be the path to a directory that will contain the volume for the database container (this is required to make changes on the database persistent).
 
 ```
 $ cd /PATH/TO/GIT/DIR/backend
