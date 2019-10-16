@@ -12,7 +12,7 @@ With Docker it is possible to run applications in customized containers. We, for
 
 To fire up the the containers, run the following:
 
-    ```cd GIT_REPO && docker-compose up -d```
+    cd GIT_REPO && docker-compose up -d
 
 This reads the `docker-compose.yml` file and sets up the containers accordingly. I will not dive into the specifics of our setup. The important thing to know is that `docker-compose` builds a mariadb and a phpmyadmin container from [dockerhub](https://hub.docker.com/) images and a node.js-webserver from the `backend/Dockerfile`. The database folder for mariadb (the database is stored under `/var/lib/mysql`) is stored at `GIT_REPO/../ese-db-volume`. If we would not store the database outside the container, it would be lost after an update to the database container which might become annoying later on in the development process (furthermore it can easily be moved and saved this way). **Three very important remarks for the use of `docker-compose`:**
 * If the design of the Database changes in a way that a table cannot just be expanded, it may be necessary to remove the folder `GIT_REPO/../ese-db-volume` (i didn't test that, however, it assume it could be problematic).
