@@ -5,12 +5,12 @@
 ### Story 1.4: As IT I must to develop an API to create users
 The data for user creation endpoint should be like:
 
-{
-  "firstname": "The name",
-  "lastname": "The lastname",
-  "email": "samplemail@ese2019.com",
-  "address": "Strasse 1",
-  "password": "password-hash"
-}
+`{`
+  `"firstname": "The name",`
+  `"lastname": "The lastname",`
+  `"email": "samplemail@ese2019.com",`
+  `"address": "Strasse 1",`
+  `"password": "password-hash"`
+`}`
 
 ## Epic 2:
