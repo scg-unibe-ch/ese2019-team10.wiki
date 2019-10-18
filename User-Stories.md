@@ -10,7 +10,8 @@ The data for user creation endpoint should be like:
   "lastname": "The lastname",
   "email": "samplemail@ese2019.com",
   "address": "Strasse 1",
-  "password": "password-hash"
+  "password": "password-hash",
+  "id_city": 1
 }`
 
 ## Epic 2:
