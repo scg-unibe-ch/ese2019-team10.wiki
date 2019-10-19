@@ -6,12 +6,12 @@
 The data for user creation endpoint should be like:
 
 `{
-  "firstname": "The name",
-  "lastname": "The lastname",
+  "firstName": "The name",
+  "lastName": "The lastname",
   "email": "samplemail@ese2019.com",
-  "address": "Strasse 1",
+  "street": "Strasse 1",
   "password": "password-hash",
-  "id_city": 1
+  "cityId": 1
 }`
-
+### Story 1.5: As IT I must to develop an API to approve users
 ## Epic 2:
