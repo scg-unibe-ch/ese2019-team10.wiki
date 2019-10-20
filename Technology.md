@@ -7,7 +7,7 @@
 ## Short introduction to Docker
 With Docker it is possible to run applications in customized containers. We, for example, run three Linux containers to develop our back-end infrastructure: one container for the express.js application, one for the MariaDB database and one for phpmyadmin. Thanks to Docker, we can easily specify what software versions we want to use and we can run this environment on Linux as well as on MacOS and on Windows (our current setup is not quite compatible with Windows).
 
-### Setup backend using docker-compose
+### Setting up backend using docker-compose
 `docker-compose` helps to 'compose' more complex Docker setups. Docker for Windows and MacOS ships with `docker-compose`, on Linux it must be installed manually (for the most distributions it can be installed from the repository).
 
 To fire up the the containers, run the following:
@@ -21,7 +21,7 @@ This reads the `docker-compose.yml` file and sets up the containers accordingly.
 * After changing something in the back-end, `docker-compose` must be called with the `--build`-flag. Otherwise Docker will use cached files instead of recompiling the TypeScript code. If you only want to build one of the services you can run `docker-compose build SERVICE_NAME` before you run `docker-compose up -d`
 * The Dockerfile for the node.js container runs `tslint` before compiling the code. This means that the container will not start up if the linter finds anything. If you really don't want this, you can change `RUN npm run tslint && npm run tsc` to `RUN npm run tsc` in the `backend/Dockerfile`. Please make sure not to commit the modified Dockerflile ;-)
 
-### Setup the whole application using docker-compose
+### Setting up the whole application using docker-compose
 There is a second file named `docker-compose-all.yml` that can be used like this:
 
     cd GIT_REPO/ && docker-compose up -f docker-compose-all.yml -d
