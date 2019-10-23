@@ -2,7 +2,7 @@ _What the API expect and what they return_
 
 ***
 
-## contents
+## Table of contents
 - [login](#user-content-apilogin)
 - [register](#user-content-apiregister)
   - [register/approved](#user-content-apiregisterapproved)
