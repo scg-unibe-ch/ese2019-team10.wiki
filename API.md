@@ -14,6 +14,9 @@ _What the API expect and what they return_
 
 ### returns
 
+```javascript
+```
+
 ***
 
 ## /api/register
@@ -33,4 +36,45 @@ _What the API expect and what they return_
 
 ### returns
 
+```javascript
+```
+
 ***
+
+## /api/register/approved
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
+
+
+***
+
+## /api/register/to-approve
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/register/approve/:id
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
