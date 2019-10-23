@@ -27,3 +27,14 @@ There is a second file named `docker-compose-all.yml` that can be used like this
     cd GIT_REPO/ && docker-compose up -f docker-compose-all.yml -d
 
 This sets up the back-end (like `docker-compose.yml` does) but also a web server serving the front-end on `localhost:8100`. The front-end project is compiled every time the docker image for the frontend-webserver is built. Like mentioned above, if change something in the application, you have to rebuild the container for this part of the application, either by rebuilding _all_ the images (`docker-compose up --build -d`) or by rebuilding only the image for which the code changed (e.g. if modified the front-end, run `docker-compose -f docker-compose-all.yml build frontend-webserver` before `docker-compose -f docker-compose-all.yml up`)
+
+### Tips
+#### Pruning
+
+Um Docker zu bereinigen und containers, images, networks und cache zu löschen, erst docker herunterfahren: `docker-compose down -d`
+
+Und dann: `docker system prune -a`
+
+Evtl. `docker system prune -a --volumes`, um auch die volumes zu löschen.
+
+[Mehr Informationen dazu gibt es hier](https://docs.docker.com/engine/reference/commandline/system_prune/).
