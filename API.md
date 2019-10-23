@@ -6,7 +6,7 @@ _What the API expect and what they return_
 - [login](#user-content-apilogin)
 - [register](#user-content-apiregister)
   - [register/approved](#user-content-apiregisterapproved)
-  - [register/to-approve](#user-content-apiregistertoapprove)
+  - [register/to-approve](#user-content-apiregisterto-approve)
   - [register/approve:id](#user-content-apiregisterapproveid)
 
 ***
