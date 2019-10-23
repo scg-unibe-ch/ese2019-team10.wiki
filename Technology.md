@@ -35,13 +35,12 @@ This sets up the back-end (like `docker-compose.yml` does) but also a web server
 ### Tips
 #### Pruning
 
-Um Docker zu bereinigen und containers, images, networks und cache zu löschen, erst docker herunterfahren: `docker-compose down -d`
+To clean docker and to delete containers, images, networks, cache, etc.:
+- First shut down docker-compose: `docker-compose down -d`
+- Second: `docker system prune -a`
+- Maybe: `docker system prune -a --volumes` to delete the volumes as well
 
-Und dann: `docker system prune -a`
-
-Evtl. `docker system prune -a --volumes`, um auch die volumes zu löschen.
-
-[Mehr Informationen dazu gibt es hier](https://docs.docker.com/engine/reference/commandline/system_prune/).
+[More information is availaible in the official documentation.](https://docs.docker.com/engine/reference/commandline/system_prune/).
 
 #### User permissions
 
