@@ -2,6 +2,15 @@ _What the API expect and what they return_
 
 ***
 
+## contents
+- [login](#user-content-apilogin)
+- [register](#user-content-apiregister)
+  - [register/approved](#user-content-apiregisterapproved)
+  - [register/to-approve](#user-content-apiregistertoapprove)
+  - [register/approve:id](#user-content-apiregisterapproveid)
+
+***
+
 ## /api/login
 ### expects
 
