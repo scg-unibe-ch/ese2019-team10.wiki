@@ -42,3 +42,11 @@ Und dann: `docker system prune -a`
 Evtl. `docker system prune -a --volumes`, um auch die volumes zu löschen.
 
 [Mehr Informationen dazu gibt es hier](https://docs.docker.com/engine/reference/commandline/system_prune/).
+
+#### User permissions
+
+To add your user to the docker group, which may be necessary if you don't want to run `docker-compose` with `sudo`:
+
+- Create the docker group if it doesn't exist already: `sudo groupadd docker`
+- Add the user to the group: `sudo usermod -aG docker $USER`
+- Restart computer or logout / login. Whichever works.
