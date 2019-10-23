@@ -39,6 +39,7 @@ To clean docker and to delete containers, images, networks, cache, etc.:
 - First shut down docker-compose: `docker-compose down -d`
 - Second: `docker system prune -a`
 - Maybe: `docker system prune -a --volumes` to delete the volumes as well
+- ⚡ Attention: This deletes a lot of stuff. ⚡
 
 [More information is availaible in the official documentation.](https://docs.docker.com/engine/reference/commandline/system_prune/).
 
