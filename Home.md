@@ -1,5 +1,4 @@
-## Welcome to the ese2019-team10  wiki!
-### Content
+## Table of contents
 
 * [Team](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Team)
 * **Models**
