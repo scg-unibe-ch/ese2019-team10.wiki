@@ -59,12 +59,20 @@ _What the API expect and what they return_
 ### returns
 
 ```javascript
+[
 {
   "id":1,
   "firstName": "Jane",
   "lastName": "Doe",
   "email": "jane@doe.com"
+},
+{
+  "id":2,
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john@doe.com"
 }
+]
 ```
 
 
@@ -79,12 +87,20 @@ _What the API expect and what they return_
 ### returns
 
 ```javascript
+[
 {
   "id":1,
   "firstName": "Jane",
   "lastName": "Doe",
   "email": "jane@doe.com"
+},
+{
+  "id":2,
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john@doe.com"
 }
+]
 ```
 
 ***
