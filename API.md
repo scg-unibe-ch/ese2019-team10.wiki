@@ -44,10 +44,22 @@ _What the API expect and what they return_
 ```
 
 ### returns
-
+#### success
 ```javascript
-```
+statusCode = 201
 
+{
+  'msg': 'User created'
+}
+```
+#### error
+```javascript
+statusCode = 500
+
+{
+  'msg': 'Error, user not created'
+}
+```
 ***
 
 ## /api/register/approved
@@ -57,8 +69,10 @@ _What the API expect and what they return_
 ```
 
 ### returns
-
+#### success
 ```javascript
+statusCode = 200
+
 [
 {
   "id":1,
@@ -74,8 +88,14 @@ _What the API expect and what they return_
 }
 ]
 ```
+#### error
+```javascript
+statusCode = 500
 
-
+{
+  'msg': 'Error, there is not user list'
+}
+```
 ***
 
 ## /api/register/to-approve
@@ -85,8 +105,10 @@ _What the API expect and what they return_
 ```
 
 ### returns
-
+#### success
 ```javascript
+statusCode = 200
+
 [
 {
   "id":1,
@@ -102,7 +124,14 @@ _What the API expect and what they return_
 }
 ]
 ```
+#### error
+```javascript
+statusCode = 500
 
+{
+  'msg': 'Error, there is not user list'
+}
+```
 ***
 
 ## /api/register/approve/:id
