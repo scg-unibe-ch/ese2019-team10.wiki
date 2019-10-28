@@ -14,4 +14,8 @@ The data for user creation endpoint should be like:
   "cityId": 1
 }`
 ### Story 1.5: As IT I must to develop an API to approve users
-## Epic 2:
+## Epic 2: Edit profile and create services
+### Story 2.1: As user I want to show and edit my profile
+### Story 2.2: As IT I must develop an API to to show and edit the user profile
+### Story 2.3: As user I want to register a service and show my services
+### Story 2.4: As IT I must to develop an API to register and show services
