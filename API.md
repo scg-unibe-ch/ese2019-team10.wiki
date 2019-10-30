@@ -62,7 +62,7 @@ statusCode = 500
 ```
 ***
 
-## /api/register/approved
+## /api/admin/approved
 ### expects
 
 ```javascript
@@ -98,7 +98,7 @@ statusCode = 500
 ```
 ***
 
-## /api/register/to-approve
+## /api/admin/to-approve
 ### expects
 
 ```javascript
@@ -134,7 +134,7 @@ statusCode = 500
 ```
 ***
 
-## /api/register/approve/:id
+## /api/admin/approve/:id
 ### expects
 
 ```javascript
