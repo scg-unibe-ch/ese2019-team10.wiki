@@ -9,6 +9,9 @@ _What the API expect and what they return_
   - [admin/approved](#user-content-apiadminapproved)
   - [admin/to-approve](#user-content-apiadminto-approve)
   - [admin/approve/:id](#user-content-apiadminapproveid)
+- profile
+  - [profile/load](#user-content-apiaprofileload)
+  - [profile/save](#user-content-apiaprofilesave)
 
 ***
 
@@ -61,6 +64,7 @@ statusCode = 500
   'msg': 'Error, user not created'
 }
 ```
+
 ***
 
 ## /api/admin/approved
@@ -97,6 +101,7 @@ statusCode = 500
   'msg': 'Error, there is not user list'
 }
 ```
+
 ***
 
 ## /api/admin/to-approve
@@ -133,12 +138,69 @@ statusCode = 500
   'msg': 'Error, there is not user list'
 }
 ```
+
 ***
 
 ## /api/admin/approve/:id
 ### expects
 
 ```javascript
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/admin/profile/load
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+{
+  "email": "jane@doe.com",
+  "id": "123",
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "gender": "Female",
+  "birthday": "YYYY-MM-DDTHH:mmZ",
+  "phone": "123 456 78 90",
+  "street": "Any Street",
+  "postalCode": "12345",
+  "city": "Any City",
+  "country": "Any Country",
+  "isServiceProvider": "true",
+  "isEventManager": "false",
+}
+```
+
+***
+
+## /api/admin/profile/save
+### expects
+
+```javascript
+{
+  "email": "jane@doe.com",
+  "password": "Password123",
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "gender": "Female",
+  "birthday": "YYYY-MM-DDTHH:mmZ",
+  "phone": "123 456 78 90",
+  "street": "Any Street",
+  "postalCode": "12345",
+  "city": "Any City",
+  "country": "Any Country",
+  "isServiceProvider": "true",
+  "isEventManager": "false",
+}
 ```
 
 ### returns
