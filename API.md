@@ -154,7 +154,7 @@ statusCode = 500
 
 ***
 
-## /api/admin/profile/load
+## /api/profile/load
 ### expects
 
 ```javascript
@@ -182,7 +182,7 @@ statusCode = 500
 
 ***
 
-## /api/admin/profile/save
+## /api/profile/save
 ### expects
 
 ```javascript
