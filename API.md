@@ -28,6 +28,11 @@ _What the API expect and what they return_
 ### returns
 
 ```javascript
+{
+    "idToken": "[long.token.string]",
+    "userId": 2,
+    "expiresIn": 120
+}
 ```
 
 ***
