@@ -9,9 +9,9 @@ _What the API expect and what they return_
   - [admin/approved](#user-content-apiadminapproved)
   - [admin/to-approve](#user-content-apiadminto-approve)
   - [admin/approve/:id](#user-content-apiadminapproveid)
-- profile
-  - [profile/load](#user-content-apiprofileload)
-  - [profile/save](#user-content-apiprofilesave)
+- user
+  - [user/profile/:id | get](#user-content-apiuserprofileidget)
+  - [user/profile/:id | put](#user-content-apiuserprofileidput)
 
 ***
 
@@ -159,7 +159,7 @@ statusCode = 500
 
 ***
 
-## /api/profile/load
+## /api/user/profile/:id | get
 ### expects
 
 ```javascript
@@ -187,7 +187,7 @@ statusCode = 500
 
 ***
 
-## /api/profile/save
+## /api/user/profile/:id | put
 ### expects
 
 ```javascript
