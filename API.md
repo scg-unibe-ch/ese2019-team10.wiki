@@ -182,6 +182,21 @@ statusCode = 500
   "country": "Any Country",
   "isServiceProvider": "true",
   "isEventManager": "false",
+  "isAdmin": "false",
+  "services": [
+  {
+  "category": "food",
+  "name": "appetisers"
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  }
+  ],
+  "events": [
+  {
+  "category": "business",
+  "name": Christmas party",
+  "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+  }
+  ]
 }
 ```
 
@@ -205,6 +220,7 @@ statusCode = 500
   "country": "Any Country",
   "isServiceProvider": "true",
   "isEventManager": "false",
+  "isAdmin": "false",
 }
 ```
 
