@@ -10,8 +10,8 @@ _What the API expect and what they return_
   - [admin/to-approve](#user-content-apiadminto-approve)
   - [admin/approve/:id](#user-content-apiadminapproveid)
 - user
-  - [user/profile/:id | get](#user-content-apiuserprofileidget)
-  - [user/profile/:id | put](#user-content-apiuserprofileidput)
+  - [user/profile/:id | get](#user-content-apiuserprofileid--get)
+  - [user/profile/:id | put](#user-content-apiuserprofileid--put)
 
 ***
 
