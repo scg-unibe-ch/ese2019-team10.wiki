@@ -15,3 +15,9 @@ The registration form:
 The message you get after registering:
 
 [[https://github.com/scg-unibe-ch/ese2019-team10/blob/master/prototypes/prototype-after-registering.jpg|width=350px]]
+
+---
+
+A page for the services:
+
+[[https://github.com/scg-unibe-ch/ese2019-team10/blob/develop/prototypes/service-prototype.jpg|width=550px]]
