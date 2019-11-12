@@ -187,14 +187,20 @@ statusCode = 500
   {
   "category": "food",
   "name": "appetisers"
-  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "price": "250CHF",
+  "availability": "Saturday and Sunday, from 8am to 12pm",
+  "place": "Zurich",
+  "quantity": "5 plates of appetisers"
   }
   ],
   "events": [
   {
   "category": "business",
-  "name": Christmas party",
-  "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+  "name": "Christmas party",
+  "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+  "date": "Friday evening, December 20, 2019",
+  "place": "Zurich"
   }
   ]
 }
@@ -221,6 +227,26 @@ statusCode = 500
   "isServiceProvider": "true",
   "isEventManager": "false",
   "isAdmin": "false",
+  "services": [
+  {
+  "category": "food",
+  "name": "appetisers"
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "price": "250CHF",
+  "availability": "Saturday and Sunday, from 8am to 12pm",
+  "place": "Zurich",
+  "quantity": "5 plates of appetisers"
+  }
+  ],
+  "events": [
+  {
+  "category": "business",
+  "name": "Christmas party",
+  "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+  "date": "Friday evening, December 20, 2019",
+  "place": "Zurich"
+  }
+  ]
 }
 ```
 
