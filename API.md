@@ -201,7 +201,7 @@ statusCode = 500
     "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
     "date": "Friday evening, December 20, 2019",
     "place": "Zurich"
-  }
+    }
   ]
 }
 ```
