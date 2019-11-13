@@ -196,7 +196,6 @@ statusCode = 500
   ],
   "events": [
     {
-    "category": "business",
     "name": "Christmas party",
     "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
     "date": "Friday evening, December 20, 2019",
