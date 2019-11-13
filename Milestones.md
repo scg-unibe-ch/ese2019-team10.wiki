@@ -7,7 +7,8 @@
 - access control for users and admins / route guarding
 - service api in backend 
 
-
+## Milestone 3
+- search functionality
 
 
 
