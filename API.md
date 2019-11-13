@@ -12,6 +12,7 @@ _What the API expect and what they return_
 - user
   - [user/profile/:id | get](#user-content-apiuserprofileid--get)
   - [user/profile/:id | put](#user-content-apiuserprofileid--put)
+  - [user/profile/service | put](#user-content-apinewservice--post)
 
 ***
 
