@@ -1,6 +1,8 @@
 ## Table of contents
 
-* [Team](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Team)
+* **Project Management**
+  * [Milestones](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Milestones)
+  * [Team](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Team)
 * **Models**
   * [Design Model](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Design-Model)
   * [Domain Model](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Domain-Model)
