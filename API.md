@@ -5,6 +5,7 @@ _What the API expect and what they return_
 ## Table of contents
 - [login](#user-content-apilogin)
 - [register](#user-content-apiregister)
+- [search](#user-content-apisearch)
 - admin
   - [admin/approved](#user-content-apiadminapproved)
   - [admin/to-approve](#user-content-apiadminto-approve)
@@ -69,6 +70,25 @@ statusCode = 500
 {
   'msg': 'Error, user not created'
 }
+```
+
+***
+
+## /api/search
+### expects
+
+```javascript
+{
+  "searchTerm": "flowers",
+}
+```
+
+### returns
+#### success
+```javascript
+```
+#### error
+```javascript
 ```
 
 ***
