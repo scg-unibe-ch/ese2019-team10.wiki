@@ -222,7 +222,7 @@ statusCode = 500
     {
     "category": "food",
     "name": "appetisers"
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "description": "Lorem ipsum dolor sit amet",
     "price": "250CHF",
     "availability": "Saturday and Sunday, from 8am to 12pm",
     "place": "Zurich",
@@ -232,7 +232,7 @@ statusCode = 500
   "events": [
     {
     "name": "Christmas party",
-    "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "description": "Ut enim ad minim veniam",
     "date": "Friday evening, December 20, 2019",
     "place": "Zurich"
     }
@@ -297,7 +297,7 @@ statusCode = 500
     {
     "category": "food",
     "name": "appetisers"
-    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "description": "Lorem ipsum dolor sit amet",
     "price": "250CHF",
     "availability": "Saturday and Sunday, from 8am to 12pm",
     "place": "Zurich",
@@ -307,7 +307,7 @@ statusCode = 500
   "events": [
     {
     "name": "Christmas party",
-    "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "description": "Ut enim ad minim veniam",
     "date": "Friday evening, December 20, 2019",
     "place": "Zurich"
     }
@@ -324,7 +324,7 @@ statusCode = 500
 {
   "category": "food",
   "name": "appetisers"
-  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "description": "Lorem ipsum dolor sit amet",
   "price": "250CHF",
   "availability": "Saturday and Sunday, from 8am to 12pm",
   "place": "Zurich",
@@ -347,7 +347,7 @@ statusCode = 500
 {
   "category": "food",
   "name": "appetisers"
-  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "description": "Lorem ipsum dolor sit amet",
   "price": "250CHF",
   "availability": "Saturday and Sunday, from 8am to 12pm",
   "place": "Zurich",
@@ -386,7 +386,7 @@ statusCode = 500
 ```javascript
 {
   "name": "Christmas party",
-  "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+  "description": "Ut enim ad minim veniam",
   "date": "Friday evening, December 20, 2019",
   "place": "Zurich",
   "userId": 1223,
@@ -406,7 +406,7 @@ statusCode = 500
 ```javascript
 {
   "name": "Christmas party",
-  "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+  "description": "Ut enim ad minim veniam",
   "date": "Friday evening, December 20, 2019",
   "place": "Zurich",
   "userId": 1223,
