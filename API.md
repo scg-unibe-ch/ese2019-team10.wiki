@@ -120,13 +120,13 @@ statusCode = 200
 
 [
 {
-  "id":1,
+  "id": 1,
   "firstName": "Jane",
   "lastName": "Doe",
   "email": "jane@doe.com"
 },
 {
-  "id":2,
+  "id": 2,
   "firstName": "John",
   "lastName": "Doe",
   "email": "john@doe.com"
@@ -157,13 +157,13 @@ statusCode = 200
 
 [
 {
-  "id":1,
+  "id": 1,
   "firstName": "Jane",
   "lastName": "Doe",
   "email": "jane@doe.com"
 },
 {
-  "id":2,
+  "id": 2,
   "firstName": "John",
   "lastName": "Doe",
   "email": "john@doe.com"
@@ -205,7 +205,7 @@ statusCode = 500
 ```javascript
 {
   "email": "jane@doe.com",
-  "id": "123",
+  "id": 123,
   "firstName": "Jane",
   "lastName": "Doe",
   "gender": "Female",
@@ -215,9 +215,9 @@ statusCode = 500
   "postalCode": "12345",
   "city": "Any City",
   "country": "Any Country",
-  "isServiceProvider": "true",
-  "isEventManager": "false",
-  "isAdmin": "false",
+  "isServiceProvider": true,
+  "isEventManager": false,
+  "isAdmin": false,
   "services": [
     {
     "category": "food",
@@ -258,8 +258,8 @@ statusCode = 500
   "postalCode": "12345",
   "city": "Any City",
   "country": "Any Country",
-  "isServiceProvider": "true",
-  "isEventManager": "false",
+  "isServiceProvider": true,
+  "isEventManager": false,
 }
 ```
 
@@ -281,7 +281,7 @@ statusCode = 500
 ```javascript
 {
   "email": "jane@doe.com",
-  "id": "123",
+  "id": 123,
   "firstName": "Jane",
   "lastName": "Doe",
   "gender": "Female",
@@ -291,8 +291,8 @@ statusCode = 500
   "postalCode": "12345",
   "city": "Any City",
   "country": "Any Country",
-  "isServiceProvider": "true",
-  "isEventManager": "false",
+  "isServiceProvider": true,
+  "isEventManager": false,
   "services": [
     {
     "category": "food",
