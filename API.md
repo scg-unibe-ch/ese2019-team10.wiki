@@ -79,7 +79,7 @@ statusCode = 500
 
 ```javascript
 {
-  "searchTerm": "flowers",
+  "searchCategory": "searchTerm",
 }
 ```
 
