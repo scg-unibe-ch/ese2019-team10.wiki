@@ -79,9 +79,11 @@ statusCode = 500
 
 ```javascript
 {
-  "searchCategory": "searchTerm",
+  "searchCategory": "category",
+  "searchTerm": "term"
 }
 ```
+"term" is any string. "category" is "everything" in the default case, "events" to search all event attributes, "services" to search all service attributes, or any specific event or service attribute, e.g. "eventName", or "servicePlace".
 
 ### returns
 #### success
