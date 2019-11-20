@@ -321,6 +321,16 @@ statusCode = 500
 ### expects
 
 ```javascript
+{
+  "category": "food",
+  "name": "appetisers"
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "price": "250CHF",
+  "availability": "Saturday and Sunday, from 8am to 12pm",
+  "place": "Zurich",
+  "quantity": "5 plates of appetisers",
+  "userId": 1223,
+}
 ```
 
 ### returns
@@ -334,6 +344,16 @@ statusCode = 500
 ### expects
 
 ```javascript
+{
+  "category": "food",
+  "name": "appetisers"
+  "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+  "price": "250CHF",
+  "availability": "Saturday and Sunday, from 8am to 12pm",
+  "place": "Zurich",
+  "quantity": "5 plates of appetisers",
+  "userId": 1223,
+}
 ```
 
 ### returns
@@ -347,6 +367,10 @@ statusCode = 500
 ### expects
 
 ```javascript
+{
+  "userId": 1223,
+  "serviceId": 309,
+}
 ```
 
 ### returns
@@ -360,6 +384,13 @@ statusCode = 500
 ### expects
 
 ```javascript
+{
+  "name": "Christmas party",
+  "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+  "date": "Friday evening, December 20, 2019",
+  "place": "Zurich",
+  "userId": 1223,
+}
 ```
 
 ### returns
@@ -373,6 +404,13 @@ statusCode = 500
 ### expects
 
 ```javascript
+{
+  "name": "Christmas party",
+  "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+  "date": "Friday evening, December 20, 2019",
+  "place": "Zurich",
+  "userId": 1223,
+}
 ```
 
 ### returns
@@ -386,6 +424,10 @@ statusCode = 500
 ### expects
 
 ```javascript
+{
+  "userId": 1223,
+  "eventId": 309,
+}
 ```
 
 ### returns
