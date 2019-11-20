@@ -13,7 +13,12 @@ _What the API expect and what they return_
 - user
   - [user/profile/:id | get](#user-content-apiuserprofileid--get)
   - [user/profile/:id | put](#user-content-apiuserprofileid--put)
-  - [user/profile/service | put](#user-content-apinewservice--post)
+  - [user/service | post](#user-content-apiuserservice--post)
+  - [user/service | put](#user-content-apiuserservice--put)
+  - [user/service | delete](#user-content-apiuserservice--delete)
+  - [user/event | post](#user-content-apiuserevent--post)
+  - [user/event | put](#user-content-apiuserevent--put)
+  - [user/event | delete](#user-content-apiuserevent--delete)
 
 ***
 
@@ -270,6 +275,84 @@ statusCode = 500
     }
   ]
 }
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/user/service | post
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/user/service | put
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/user/service | delete
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/user/event | post
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/user/event | put
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/user/event | delete
+### expects
+
+```javascript
 ```
 
 ### returns
