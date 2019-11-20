@@ -11,14 +11,21 @@ _What the API expect and what they return_
   - [admin/to-approve](#user-content-apiadminto-approve)
   - [admin/approve/:id](#user-content-apiadminapproveid)
 - user
-  - [user/profile/:id | get](#user-content-apiuserprofileid--get)
-  - [user/profile/:id | put](#user-content-apiuserprofileid--put)
-  - [user/service | post](#user-content-apiuserservice--post)
-  - [user/service | put](#user-content-apiuserservice--put)
-  - [user/service | delete](#user-content-apiuserservice--delete)
-  - [user/event | post](#user-content-apiuserevent--post)
-  - [user/event | put](#user-content-apiuserevent--put)
-  - [user/event | delete](#user-content-apiuserevent--delete)
+  - profile
+    - [user/profile/:id | get](#user-content-apiuserprofileid--get)
+    - [user/profile/:id | put](#user-content-apiuserprofileid--put)
+  - public
+    - [user/public/:id | get](#user-content-apiuserpublicid--get)
+  - service
+    - [user/service | post](#user-content-apiuserservice--post)
+    - [user/service | put](#user-content-apiuserservice--put)
+    - [user/service | delete](#user-content-apiuserservice--delete)
+  - event
+    - [user/event | post](#user-content-apiuserevent--post)
+    - [user/event | put](#user-content-apiuserevent--put)
+    - [user/event | delete](#user-content-apiuserevent--delete)
+
+  
 
 ***
 
@@ -253,9 +260,41 @@ statusCode = 500
   "country": "Any Country",
   "isServiceProvider": "true",
   "isEventManager": "false",
-  "isAdmin": "false",
+}
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/user/public/:id | get
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+{
+  "email": "jane@doe.com",
+  "id": "123",
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "gender": "Female",
+  "birthday": "YYYY-MM-DDTHH:mmZ",
+  "phone": "123 456 78 90",
+  "street": "Any Street",
+  "postalCode": "12345",
+  "city": "Any City",
+  "country": "Any Country",
+  "isServiceProvider": "true",
+  "isEventManager": "false",
   "services": [
-  {
+    {
     "category": "food",
     "name": "appetisers"
     "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
@@ -267,7 +306,6 @@ statusCode = 500
   ],
   "events": [
     {
-    "category": "business",
     "name": "Christmas party",
     "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
     "date": "Friday evening, December 20, 2019",
@@ -275,11 +313,6 @@ statusCode = 500
     }
   ]
 }
-```
-
-### returns
-
-```javascript
 ```
 
 ***
