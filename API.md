@@ -17,10 +17,12 @@ _What the API expect and what they return_
   - public
     - [user/public/:id | get](#user-content-apiuserpublicid--get)
   - service
+    - [user/service/:userId/:serviceId | get](#user-content-apiuserserviceuseridserviceid--get)
     - [user/service | post](#user-content-apiuserservice--post)
     - [user/service | put](#user-content-apiuserservice--put)
     - [user/service | delete](#user-content-apiuserservice--delete)
   - event
+    - [user/event/:userId/:eventId | get](#user-content-apiusereventuserideventeid--get)
     - [user/event | post](#user-content-apiuserevent--post)
     - [user/event | put](#user-content-apiuserevent--put)
     - [user/event | delete](#user-content-apiuserevent--delete)
@@ -317,6 +319,29 @@ statusCode = 500
 
 ***
 
+## /api/user/service/:userId/:serviceId | get
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+{
+  "category": "food",
+  "name": "appetisers"
+  "description": "Lorem ipsum dolor sit amet",
+  "price": "250CHF",
+  "availability": "Saturday and Sunday, from 8am to 12pm",
+  "place": "Zurich",
+  "quantity": "5 plates of appetisers",
+  "serviceId": 1223,
+}
+```
+
+***
+
 ## /api/user/service | post
 ### expects
 
@@ -377,6 +402,27 @@ statusCode = 500
 
 ```javascript
 ```
+
+***
+
+## /api/user/event/:userId/:eventId | get
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+{
+  "name": "Christmas party",
+  "description": "Ut enim ad minim veniam",
+  "date": "Friday evening, December 20, 2019",
+  "place": "Zurich",
+  "eventId": 1223,
+}
+```
+
 
 ***
 
