@@ -102,6 +102,20 @@ statusCode = 500
 ### returns
 #### success
 ```javascript
+{
+  "services": [
+  { 
+   },
+  {
+   }
+  ],
+  "events": [
+  { 
+   },
+  ],
+  "users": [
+  ]
+}
 ```
 #### error
 ```javascript
