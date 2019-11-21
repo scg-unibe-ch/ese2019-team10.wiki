@@ -26,8 +26,8 @@ _What the API expect and what they return_
     - [user/event | post](#user-content-apiuserevent--post)
     - [user/event | put](#user-content-apiuserevent--put)
     - [user/event | delete](#user-content-apiuserevent--delete)
-
-  
+  - book
+    - [user/service/book | post](#user-content-apiuserservicebook--post)
 
 ***
 
@@ -480,3 +480,24 @@ statusCode = 500
 
 ```javascript
 ```
+
+
+***
+
+## /api/user/service/book | post
+### expects
+
+```javascript
+{
+  "userId": 1223,
+  "serviceId": 309,
+  "bookerId": 923
+}
+```
+
+### returns
+
+```javascript
+```
+
+***
