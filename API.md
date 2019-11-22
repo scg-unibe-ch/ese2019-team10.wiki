@@ -520,9 +520,10 @@ statusCode = 500
 
 ```javascript
 {
-  "userId": 1223,
+  "serviceProviderId": 1223,
   "serviceId": 309,
-  "bookerId": 923
+  "eventManagerId": 923,
+  "eventId": 313,
 }
 ```
 
