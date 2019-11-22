@@ -524,6 +524,7 @@ statusCode = 500
   "serviceId": 309,
   "eventManagerId": 923,
   "eventId": 313,
+  "message": "Hi, I'd like to book your service under such and such conditions."
 }
 ```
 
