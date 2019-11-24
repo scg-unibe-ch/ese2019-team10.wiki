@@ -377,13 +377,14 @@ statusCode = 500
 
 ```javascript
 {
-  "category": "food",
   "name": "appetisers"
   "description": "Lorem ipsum dolor sit amet",
   "price": "250CHF",
   "availability": "Saturday and Sunday, from 8am to 12pm",
   "place": "Zurich",
+  "available": 1,
   "quantity": "5 plates of appetisers",
+  "categoryId": 3,
   "userId": 1223,
 }
 ```
