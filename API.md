@@ -348,7 +348,7 @@ statusCode = 500
 
 ***
 
-## /api/user/service/:userId/:serviceId | get
+## /api/user/service/:id | get
 ### expects
 
 ```javascript
@@ -396,19 +396,20 @@ statusCode = 500
 
 ***
 
-## /api/user/service | put
+## /api/user/service/:id | put
 ### expects
 
 ```javascript
-{
-  "category": "food",
-  "name": "appetisers"
+{  
+  "name": "appetisers",
   "description": "Lorem ipsum dolor sit amet",
   "price": "250CHF",
+  "available": 1,
   "availability": "Saturday and Sunday, from 8am to 12pm",
   "place": "Zurich",
   "quantity": "5 plates of appetisers",
-  "userId": 1223,
+  "categoryId": 1,
+  "userId": 1223
 }
 ```
 
