@@ -1,4 +1,4 @@
-_What the API expect and what they return_
+_What the APIs expect and what they return._
 
 ***
 
@@ -28,6 +28,7 @@ _What the API expect and what they return_
     - [user/event | delete](#user-content-apiuserevent--delete)
   - book
     - [user/service/book | post](#user-content-apiuserservicebook--post)
+    - [user/service/confirm | post](#user-content-apiuserserviceconfirm--post)
 
 ***
 
@@ -527,6 +528,28 @@ statusCode = 500
   "eventManagerId": 923,
   "eventId": 313,
   "message": "Hi, I'd like to book your service under such and such conditions."
+}
+```
+
+### returns
+
+```javascript
+```
+
+***
+
+## /api/user/service/confirm | post
+### expects
+
+```javascript
+{
+  "serviceProviderId": 1223,
+  "serviceId": 309,
+  "eventManagerId": 923,
+  "eventId": 313,
+  "reply": "Yeah, sure.",
+  "responded": true,
+  "booked": true,
 }
 ```
 
