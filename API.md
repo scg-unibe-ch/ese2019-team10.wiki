@@ -17,7 +17,7 @@ _What the APIs expect and what they return._
   - public
     - [user/public/:id | get](#user-content-apiuserpublicid--get)
   - service
-    - [user/service/:userId/:serviceId | get](#user-content-apiuserserviceuseridserviceid--get)
+    - [user/service/:id | get](#user-content-apiuserserviceuseridserviceid--get)
     - [user/service | post](#user-content-apiuserservice--post)
     - [user/service | put](#user-content-apiuserservice--put)
     - [user/service | delete](#user-content-apiuserservice--delete)
