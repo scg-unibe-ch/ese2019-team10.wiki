@@ -252,17 +252,23 @@ statusCode = 500
   "isAdmin": false,
   "services": [
     {
-    "category": "food",
+    "id": 1,
     "name": "appetisers"
     "description": "Lorem ipsum dolor sit amet",
     "price": "250CHF",
+    "available": true,
     "availability": "Saturday and Sunday, from 8am to 12pm",
     "place": "Zurich",
     "quantity": "5 plates of appetisers"
+    "category": {
+         "id": 1,
+         "name": "Objects"
+      }
     }
   ],
   "events": [
     {
+    "id": 1,
     "name": "Christmas party",
     "description": "Ut enim ad minim veniam",
     "date": "Friday evening, December 20, 2019",
