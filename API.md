@@ -22,7 +22,7 @@ _What the APIs expect and what they return._
     - [user/service | put](#user-content-apiuserservice--put)
     - [user/service | delete](#user-content-apiuserservice--delete)
   - event
-    - [user/event/:userId/:eventId | get](#user-content-apiusereventuserideventid--get)
+    - [user/event/:id | get](#user-content-apiusereventuserideventid--get)
     - [user/event | post](#user-content-apiuserevent--post)
     - [user/event | put](#user-content-apiuserevent--put)
     - [user/event | delete](#user-content-apiuserevent--delete)
@@ -444,7 +444,7 @@ statusCode = 500
 
 ***
 
-## /api/user/event/:userId/:eventId | get
+## /api/user/event/:id | get
 ### expects
 
 ```javascript
@@ -458,7 +458,6 @@ statusCode = 500
   "description": "Ut enim ad minim veniam",
   "date": "Friday evening, December 20, 2019",
   "place": "Zurich",
-  "eventId": 1223,
   "userId": 987,
 }
 ```
