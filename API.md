@@ -22,7 +22,7 @@ _What the APIs expect and what they return._
     - [user/service | put](#user-content-apiuserservice--put)
     - [user/service | delete](#user-content-apiuserservice--delete)
   - event
-    - [user/event/:id | get](#user-content-apiusereventuserideventid--get)
+    - [user/event/:id | get](#apiusereventid--get)
     - [user/event | post](#user-content-apiuserevent--post)
     - [user/event | put](#user-content-apiuserevent--put)
     - [user/event | delete](#user-content-apiuserevent--delete)
