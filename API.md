@@ -24,7 +24,7 @@ _What the APIs expect and what they return._
   - event
     - [user/event/:id | get](#apiusereventid--get)
     - [user/event | post](#user-content-apiuserevent--post)
-    - [user/event | put](#user-content-apiuserevent--put)
+    - [user/event/:id | put](#user-content-apiuserevent--put)
     - [user/event | delete](#user-content-apiuserevent--delete)
   - book
     - [user/service/book | post](#user-content-apiuserservicebook--post)
@@ -485,7 +485,7 @@ statusCode = 500
 
 ***
 
-## /api/user/event | put
+## /api/user/event/:id | put
 ### expects
 
 ```javascript
