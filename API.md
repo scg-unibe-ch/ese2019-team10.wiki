@@ -564,3 +564,14 @@ statusCode = 500
 ```
 
 ***
+## /api/categories/list
+
+### expects | get
+### returns
+'''
+[
+  {key: number, value: string},
+  ...
+  {key: number, value: string}
+]
+'''
