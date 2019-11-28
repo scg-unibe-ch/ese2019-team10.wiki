@@ -566,7 +566,7 @@ statusCode = 500
 ```
 
 ***
-## /api/categories/list | get
+## /api/category/list | get
 
 ### expects 
 ### returns
