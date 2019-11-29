@@ -30,7 +30,7 @@ _What the APIs expect and what they return._
     - [user/service/book | post](#user-content-apiuserservicebook--post)
     - [user/service/confirm | post](#user-content-apiuserserviceconfirm--post)
   - category
-    - [category/list | get](#user-content-apicategorieslist--get)
+    - [category/list | get](#user-content-apicategorylist--get)
 
 ***
 
@@ -569,11 +569,12 @@ statusCode = 500
 ## /api/category/list | get
 
 ### expects 
+
 ### returns
 ```javascript
 [
-  {key: number, value: string},
+  {id: 1, name: string},
   ...
-  {key: number, value: string}
+  {id: number, name: string}
 ]
 ```
