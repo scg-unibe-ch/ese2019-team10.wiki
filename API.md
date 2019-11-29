@@ -573,8 +573,8 @@ statusCode = 500
 ### returns
 ```javascript
 [
-  {id: 1, name: string},
+  {id: number1, name: string1},
   ...
-  {id: number, name: string}
+  {id: numbern, name: stringn}
 ]
 ```
