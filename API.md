@@ -34,7 +34,7 @@ _What the APIs expect and what they return._
 
 ***
 
-## /api/login
+## /api/login | post
 ### expects
 
 ```javascript
@@ -56,7 +56,7 @@ _What the APIs expect and what they return._
 
 ***
 
-## /api/register
+## /api/register | post
 ### expects
 
 ```javascript
@@ -91,16 +91,17 @@ statusCode = 500
 
 ***
 
-## /api/search
+## /api/search | post
 ### expects
 
 ```javascript
 {
   "searchCategory": "category",
   "searchTerm": "term"
+  "searchAttribute": "term"
 }
 ```
-"term" is any string. "category" is "everything" in the default case, "events" to search all event attributes, "services" to search all service attributes, or any specific event or service attribute, e.g. "eventName", or "servicePlace".
+"term" is any string. "category" is "everything" in the default case, "events" to search all event attributes, "services" to search all service attributes, or any specific event or service attribute, e.g. "name", or "place".
 
 ### returns
 #### success
@@ -141,7 +142,44 @@ statusCode = 500
 
 ***
 
-## /api/admin/approved
+## /api/admin/approved | get
+### expects
+
+```javascript
+```
+
+### returns
+#### success
+```javascript
+statusCode = 200
+
+[
+{
+  "id": 1,
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "jane@doe.com"
+},
+{
+  "id": 2,
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john@doe.com"
+}
+]
+```
+#### error
+```javascript
+statusCode = 500
+
+{
+  'msg': 'Error, there is no user list'
+}
+```
+
+***
+
+## /api/admin/to-approve | get
 ### expects
 
 ```javascript
@@ -178,44 +216,7 @@ statusCode = 500
 
 ***
 
-## /api/admin/to-approve
-### expects
-
-```javascript
-```
-
-### returns
-#### success
-```javascript
-statusCode = 200
-
-[
-{
-  "id": 1,
-  "firstName": "Jane",
-  "lastName": "Doe",
-  "email": "jane@doe.com"
-},
-{
-  "id": 2,
-  "firstName": "John",
-  "lastName": "Doe",
-  "email": "john@doe.com"
-}
-]
-```
-#### error
-```javascript
-statusCode = 500
-
-{
-  'msg': 'Error, there is not user list'
-}
-```
-
-***
-
-## /api/admin/approve/:id
+## /api/admin/approve/:id | put
 ### expects
 
 ```javascript
