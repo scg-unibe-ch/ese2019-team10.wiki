@@ -3,13 +3,13 @@ _What the APIs expect and what they return._
 ***
 
 ## Table of contents
-- [login](#user-content-apilogin)
-- [register](#user-content-apiregister)
-- [search](#user-content-apisearch)
+- [login | post](#user-content-apilogin--post)
+- [register | post](#user-content-apiregister--post)
+- [search | post](#user-content-apisearch--post)
 - admin
-  - [admin/approved](#user-content-apiadminapproved)
-  - [admin/to-approve](#user-content-apiadminto-approve)
-  - [admin/approve/:id](#user-content-apiadminapproveid)
+  - [admin/approved | get](#user-content-apiadminapproved--get)
+  - [admin/to-approve | get](#user-content-apiadminto-approve--get)
+  - [admin/approve/:id | put](#user-content-apiadminapproveid--put)
 - user
   - profile
     - [user/profile/:id | get](#user-content-apiuserprofileid--get)
