@@ -20,12 +20,12 @@ _What the APIs expect and what they return._
     - [user/service/:id | get](#apiuserserviceid--get)
     - [user/service | post](#user-content-apiuserservice--post)
     - [user/service | put](#user-content-apiuserservice--put)
-    - [user/service | delete](#user-content-apiuserservice--delete)
+    - [user/service/:id | delete](#user-content-apiuserserviceid--delete)
   - event
     - [user/event/:id | get](#apiusereventid--get)
     - [user/event | post](#user-content-apiuserevent--post)
     - [user/event/:id | put](#user-content-apiuserevent--put)
-    - [user/event | delete](#user-content-apiuserevent--delete)
+    - [user/event/:id | delete](#user-content-apiusereventid--delete)
   - book
     - [user/service/book | post](#user-content-apiuserservicebook--post)
     - [user/service/confirm | post](#user-content-apiuserserviceconfirm--post)
@@ -430,14 +430,11 @@ statusCode = 500
 
 ***
 
-## /api/user/service | delete
+## /api/user/service/:id | delete
 ### expects
 
 ```javascript
-{
-  "userId": 1223,
-  "serviceId": 309,
-}
+the service's id as an url paramter
 ```
 
 ### returns
@@ -508,14 +505,11 @@ statusCode = 500
 
 ***
 
-## /api/user/event | delete
+## /api/user/event/:id | delete
 ### expects
 
 ```javascript
-{
-  "userId": 1223,
-  "eventId": 309,
-}
+the event's id as an url paramter
 ```
 
 ### returns
