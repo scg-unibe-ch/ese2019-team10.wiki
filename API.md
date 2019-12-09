@@ -210,7 +210,7 @@ statusCode = 200
 statusCode = 500
 
 {
-  'msg': 'Error, there is not user list'
+  'msg': 'Error, there is no user list'
 }
 ```
 
@@ -219,7 +219,8 @@ statusCode = 500
 ## /api/admin/approve/:id | put
 ### expects
 
-```javascript
+```
+the users's id as an url paramter
 ```
 
 ### returns
@@ -232,7 +233,8 @@ statusCode = 500
 ## /api/user/profile/:id | get
 ### expects
 
-```javascript
+```
+the user's id as an url paramter
 ```
 
 ### returns
@@ -314,7 +316,8 @@ statusCode = 500
 ## /api/user/public/:id | get
 ### expects
 
-```javascript
+```
+the user's id as an url paramter
 ```
 
 ### returns
@@ -361,7 +364,8 @@ statusCode = 500
 ## /api/user/service/:id | get
 ### expects
 
-```javascript
+```
+the service's id as an url paramter
 ```
 
 ### returns
@@ -447,7 +451,8 @@ the service's id as an url paramter
 ## /api/user/event/:id | get
 ### expects
 
-```javascript
+```
+the event's id as an url paramter
 ```
 
 ### returns
@@ -568,8 +573,14 @@ the event's id as an url paramter
 ### returns
 ```javascript
 [
-  {"id": number1, "name": "string1"},
+  {
+  "id": number_1, 
+  "name": "string_1"
+  },
   ...
-  {"id": numbern, "name": "stringn"}
+  {
+  "id": number_n, 
+  "name": "string_n"
+  }
 ]
 ```
