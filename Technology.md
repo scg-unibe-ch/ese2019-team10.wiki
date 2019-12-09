@@ -43,10 +43,11 @@ To clean docker and to delete containers, images, networks, cache, etc.:
 
 [More information is availaible in the official documentation.](https://docs.docker.com/engine/reference/commandline/system_prune/).
 
-#### User permissions
+#### User permissions (this only concerns Linux)
 
 To add your user to the docker group, which may be necessary if you don't want to run `docker-compose` with `sudo`:
 
 - Create the docker group if it doesn't exist already: `sudo groupadd docker`
 - Add the user to the group: `sudo usermod -aG docker $USER`
 - Restart computer or logout / login. Whichever works.
+Notice that this can be considered a security risk for it allows members of the docker-group to write to the filesystem with root permissions! More on this [here](https://docs.docker.com/engine/security/security/).
