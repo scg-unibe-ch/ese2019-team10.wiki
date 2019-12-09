@@ -513,7 +513,7 @@ the event's id as an url paramter
 ## /api/user/event/:id | delete
 ### expects
 
-```javascript
+```
 the event's id as an url paramter
 ```
 
