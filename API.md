@@ -613,6 +613,56 @@ the event's id as an url paramter
     }
 ]
 ```
+
+***
+
+## /api/user/service/list-requests/:id | get
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+[
+    {
+        "id": 1,
+        "name": "Service 1",
+        "eventServices": [
+            {
+                "eventId": 1,
+                "message": "Message 1",
+                "event": {
+                    "name": "Event 1",
+                    "user": {
+                        "firstName": "The Name",
+                        "email": "thename@email.com"
+                    }
+                }
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "name": "Service 2",
+        "eventServices": [
+            {
+                "eventId": 1,
+                "message": "Message 2",
+                "event": {
+                    "name": "Event 1",
+                    "user": {
+                        "firstName": "The Name",
+                        "email": "thename@email.com"
+                    }
+                }
+            }
+        ]
+    }
+]
+```
+
 ***
 ## /api/category/list | get
 
