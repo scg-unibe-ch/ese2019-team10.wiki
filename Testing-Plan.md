@@ -9,3 +9,4 @@ The backend was tested using [Postman](https://www.getpostman.com/), you can fin
 
 # Frontend
 To validate the API response we developed Ionic services and the result was printed on console. That for each endpoint.
+For forms and interfaces we test each [user story](https://github.com/scg-unibe-ch/ese2019-team10/wiki/User-Stories)and the acceptance criteria in the [epics](https://github.com/scg-unibe-ch/ese2019-team10/wiki/Epics).
