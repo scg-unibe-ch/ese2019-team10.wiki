@@ -29,6 +29,7 @@ _What the APIs expect and what they return._
   - book
     - [user/service/book | post](#user-content-apiuserservicebook--post)
     - [user/service/confirm | post](#user-content-apiuserserviceconfirm--post)
+    - [user/service/to-confirm/:id | get](#apiuserserviceto-confirmid--get)
   - category
     - [category/list | get](#user-content-apicategorylist--get)
 
