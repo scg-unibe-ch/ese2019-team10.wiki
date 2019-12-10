@@ -1,5 +1,8 @@
 ## Platforms
-* Ionic v x.x
+* [Ionic](https://ionicframework.com/)
+* [Node.js](https://nodejs.org/en/)
+* [NPM](https://www.npmjs.com/)
+* [Angular CLI](https://cli.angular.io/)
 * Express.js 4.17.1
 * Database: PostgreSQL v 12
 * Docker v x.x
