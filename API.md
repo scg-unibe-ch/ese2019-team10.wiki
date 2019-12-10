@@ -30,6 +30,8 @@ _What the APIs expect and what they return._
     - [user/service/book | post](#user-content-apiuserservicebook--post)
     - [user/service/confirm | post](#user-content-apiuserserviceconfirm--post)
     - [user/service/to-confirm/:id | get](#apiuserserviceto-confirmid--get)
+    - [user/service/list-requests/:id | get](#apiuserservicelist-requestsid--get)
+    - [user/service/request/:evenId/:serviceId | delete](#apiuserservicerequestevenIdserviceId--delete)
   - category
     - [category/list | get](#user-content-apicategorylist--get)
 
