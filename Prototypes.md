@@ -24,6 +24,10 @@ A page for the services:
 
 [[https://github.com/scg-unibe-ch/ese2019-team10/blob/master/prototypes/prototype-create-service.jpg|width=550px]]
 [[https://github.com/scg-unibe-ch/ese2019-team10/blob/master/prototypes/prototype-formular-service.jpg|width=550px]]
+
+---
+
+A page for the events:
 [[https://github.com/scg-unibe-ch/ese2019-team10/blob/master/prototypes/prototype-event.jpg|width=550px]]
 [[https://github.com/scg-unibe-ch/ese2019-team10/blob/master/prototypes/prototype-navigation.jpg|width=550px]]
 [[https://github.com/scg-unibe-ch/ese2019-team10/blob/master/prototypes/prototype-menu.jpg|width=550px]]
