@@ -25,7 +25,7 @@
 * Story 4.1: As service provider, I want to confirm or reject a service request
 * Story 4.2: As IT, I must to develop an API to to confirm or reject a service request
 ## Epic 5: Search
-* Story 4.1: As user, I want to search services, events and users
-* Story 4.2: As IT, I must to develop an API to to search services, events and users
-* Story 4.3: As user, I want to view the detailed information of a search result
-* Story 4.4: As IT, I must view the detailed information of a search result
+* Story 5.1: As user, I want to search services, events and users
+* Story 5.2: As IT, I must to develop an API to to search services, events and users
+* Story 5.3: As user, I want to view the detailed information of a search result
+* Story 5.4: As IT, I must view the detailed information of a search result
