@@ -21,6 +21,7 @@ The message you get after registering:
 A page for the services:
 
 [[https://github.com/scg-unibe-ch/ese2019-team10/blob/develop/prototypes/service-prototype.jpg|width=550px]]
+
 ---
 
 Navigation:
