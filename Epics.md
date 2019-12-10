@@ -1,4 +1,4 @@
-## Epics of the project 
+Epics of the project 
 ###  Authentication and authorization
 User and security management.
 #### Acceptance Criteria
