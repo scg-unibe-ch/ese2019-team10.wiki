@@ -12,28 +12,28 @@ _Publish services for events._
 
 ### Acceptance Criteria
 * Users with a service provider profile can create services
-* Users with a service provider profile can view, edit and delete services
+* Users with a service provider profile can view, edit, and delete services
 
 ##  Events
-Event management.
+_Event management._
 
 #### Acceptance Criteria
 * Users with an event manager profile can create events
-* Users with an event manager profile can view, edit and delete events
+* Users with an event manager profile can view, edit, and delete events
 
 ##  Booking
-Service requests and confirmation (or rejection)
+_Service requests and confirmation / rejection_
 
 ### Acceptance Criteria
-* Users with an event manager profile can request for a service
+* Users with an event manager profile can request a service
 * Users with an event manager profile can delete a service request
 * Users with an event manager profile can view their services requests
 * Users with a service provider profile can confirm or reject a service request
 * Users with a service provider profile can view service requests from event managers
 
 ##  Search
-General search system
+_General search system_
 
 ### Acceptance Criteria
-* Users can search for services, events and other users
+* Users can search for services, events, and other users
 * Users can view the detailed information of the results
