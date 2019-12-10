@@ -1,7 +1,10 @@
 ## Epics of the project 
 ###  Authentication and authorization
-Users can create an account and log in. They can show and edit their profile.
+User and security management.
 #### Acceptance Criteria
+* Users can create an account and log in
+* Users can show and edit their profile
+* User can log in and log out
 ###  Services
 Users with a service provider profile can create, show, edit and delete services.
 #### Acceptance Criteria
