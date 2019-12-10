@@ -1,5 +1,5 @@
 ### General description of the project
-(Problem or need to solve, entities, relationships, roles, etc.)
+_(Problems or needs to solve, entities, relationships, roles, etc.)_
 
 We will build an event management platform. On this platform several types of **service providers** such as venue owners, photographers, caterers can *register* their **services**. Other registered **users**, in turn, can *search* for desired **services** required for their **event**, select the ones they wish *to book*, and add those to the **cart** or a personal **event planner**.
 
