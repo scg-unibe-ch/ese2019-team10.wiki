@@ -517,7 +517,7 @@ the event's id as an url paramter
 ### expects
 
 ```
-the event's id as an url paramter
+the event's id as an url parameter
 ```
 
 ### returns
@@ -665,6 +665,18 @@ the event's id as an url paramter
 ]
 ```
 
+***
+
+## /api/user/service/request/:evenId/:serviceId | delete
+### expects
+
+```javascript
+```
+
+### returns
+
+```javascript
+```
 ***
 ## /api/category/list | get
 
