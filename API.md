@@ -628,40 +628,36 @@ the event's id as an url parameter
 
 ```javascript
 [
-    {
-        "id": 1,
-        "name": "Service 1",
-        "eventServices": [
-            {
-                "eventId": 1,
-                "message": "Message 1",
-                "event": {
-                    "name": "Event 1",
-                    "user": {
-                        "firstName": "The Name",
-                        "email": "thename@email.com"
-                    }
-                }
-            }
-        ]
-    },
-    {
-        "id": 2,
-        "name": "Service 2",
-        "eventServices": [
-            {
-                "eventId": 1,
-                "message": "Message 2",
-                "event": {
-                    "name": "Event 1",
-                    "user": {
-                        "firstName": "The Name",
-                        "email": "thename@email.com"
-                    }
-                }
-            }
-        ]
-    }
+	{
+		"name":"Aven 1",
+		"eventServices":
+		[
+			{
+				"eventId":1,
+				"serviceId":1,
+				"message":"Hola",
+				"reply":"Lo siento",
+				"responded":true,
+				"booked":true,
+				"service":
+				{
+					"name":"Service 1"
+				}
+			},
+			{
+				"eventId":1,
+				"serviceId"2,
+				"message":"Hello",
+				"reply":"Sorry",
+				"responded":true,
+				"booked":false,
+				"service":
+				{
+					"name":"Service 2"
+				}
+			}
+		]
+	}
 ]
 ```
 
