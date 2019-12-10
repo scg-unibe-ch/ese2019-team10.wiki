@@ -5,6 +5,7 @@ User and security management.
 * Users can create an account
 * Users can view and edit their profile
 * User can log in and log out
+* User with administrator profile can approve accounts
 ###  Services
 Publish services for events.
 #### Acceptance Criteria
